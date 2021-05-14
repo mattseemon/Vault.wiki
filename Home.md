@@ -6,7 +6,7 @@ Welcome to the Vault wiki! A file system based secrets repository, powered by Op
 
 ## Table of Content
 
-* [Contributing-to-Vault-Project](Contributing-to-Vault-Project)
+* [Contributing to Vault Project](Contributing-to-Vault-Project)
   * [Using the issue tracker](Contributing-to-Vault-Project#issue-tracker)
   * [Bug reports](Contributing-to-Vault-Project#bugs)
   * [Feature requests](Contributing-to-Vault-Project#features)

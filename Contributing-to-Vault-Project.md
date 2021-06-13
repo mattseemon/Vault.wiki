@@ -36,34 +36,7 @@ _definitely_ responsible for the issue.
 A good bug report shouldn't leave others needing to chase you up for more
 information. Please try to be as detailed as possible in your report.
 
-Example: 
-
-    # [BUG] - Title of the issue
-
-    ## Properties (Required)
-    Property | Value
-    --------------- | -------------
-    Application Version | <App Version #>
-    OS Version | <OS Version #>
-    
-    ## Summary of the issue (Required)
-
-    ## Steps to reproduce the issue (Required)
-       1. ---
-       2. ---
-
-    ## Expected Behavior (Required)
-       - 
-       - 
-
-    ## Current Behavior (Required)
-       - 
-       - 
-
-    ## Additional Comments
-       - 
-       - 
-
+ * Use the following [template to report bugs](https://github.com/mattseemon/Vault/blob/main/.github/ISSUE_TEMPLATE/bug_report.md)
 
 <a name="features"></a>
 ## Feature requests
@@ -73,6 +46,7 @@ fits with the scope and aims of the project. It's up to *you* to make a strong
 case to convince the project developers of the merits of this feature. Please
 provide as much detail and context as possible.
 
+ * Use the following [template to request for new features](https://github.com/mattseemon/Vault/blob/main/.github/ISSUE_TEMPLATE/feature_request.md)
 
 <a name="pull-requests"></a>
 ## Pull requests
